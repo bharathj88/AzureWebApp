@@ -1,0 +1,23 @@
+<h2 class="route-title">{{ routeTitle }}</h2>
+
+<div *ngIf="loading" class="full-center">
+  <mat-spinner></mat-spinner>
+  
+</div>
+<div *ngIf="error" class="error-message">{{ error }}</div>
+
+<ng-container *ngIf="!loading && !error">
+  <div class="cards-grid">
+    <mat-card class="song-card" *ngFor="let song of songs" appearance="outlined">
+      <div class="cover">
+        <img [src]="song.imageurl" [alt]="song.title" />
+        <button class="play-btn" type="button" aria-label="Play">
+          <a [href]="song.url" target="_blank">Play</a>
+        </button>
+      </div>
+      <div class="title" title="{{ song.title }}">{{ song.title }}</div>
+      <div class="subtitle" title="{{ song.artist }}">{{ song.artist }}</div>
+    </mat-card>
+  </div>
+</ng-container>
+

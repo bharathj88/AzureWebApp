@@ -1,0 +1,12 @@
+<div class="popular-artists">
+  <div class="header-row">
+    <h2>Popular artists</h2>
+    <a class="show-all" href="#">Show all</a>
+  </div>
+  <div class="artists-list">
+    <div class="artist-card" *ngFor="let artist of artists">
+      <img [src]="artist.image" alt="{{artist.name}}" class="artist-img" />
+      <div class="artist-name">{{artist.name}}</div>
+    </div>
+  </div>
+</div>

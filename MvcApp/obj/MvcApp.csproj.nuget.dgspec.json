@@ -1,26 +1,29 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Organized\\GitRepo\\AgentApp\\MvcApp\\MvcApp.csproj": {}
+    "C:\\GITRepo\\AzureWebApp\\MvcApp\\MvcApp.csproj": {}
   },
   "projects": {
-    "C:\\Organized\\GitRepo\\AgentApp\\MvcApp\\MvcApp.csproj": {
+    "C:\\GITRepo\\AzureWebApp\\MvcApp\\MvcApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Organized\\GitRepo\\AgentApp\\MvcApp\\MvcApp.csproj",
+        "projectUniqueName": "C:\\GITRepo\\AzureWebApp\\MvcApp\\MvcApp.csproj",
         "projectName": "MvcApp",
-        "projectPath": "C:\\Organized\\GitRepo\\AgentApp\\MvcApp\\MvcApp.csproj",
-        "packagesPath": "C:\\Users\\bharathkumar.j02\\.nuget\\packages\\",
-        "outputPath": "C:\\Organized\\GitRepo\\AgentApp\\MvcApp\\obj\\",
+        "projectPath": "C:\\GITRepo\\AzureWebApp\\MvcApp\\MvcApp.csproj",
+        "packagesPath": "C:\\Users\\DELL\\.nuget\\packages\\",
+        "outputPath": "C:\\GITRepo\\AzureWebApp\\MvcApp\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\bharathkumar.j02\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\DELL\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net8.0"
         ],
         "sources": {
-          "https://api.nuget.org/v3/index.json": {}
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {},
+          "https://www.nuget.org/api/v2": {}
         },
         "frameworks": {
           "net8.0": {
@@ -61,7 +64,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.311/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.303/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

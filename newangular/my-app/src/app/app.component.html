@@ -1,0 +1,52 @@
+
+<mat-toolbar color="primary" style="display: flex; justify-content: center; align-items: center;">
+  <span class="header-title" style="flex: 1; text-align: left;">Songs Recommendation</span>
+  <form class="search-form" style="margin: 0 auto; display: flex; align-items: center;">
+    <mat-form-field appearance="outline" class="search-input-field" [ngClass]="{ 'search-active': searchActive }" style="padding-top:20px; width: 350px;">
+      
+      <input matInput
+             type="text"
+             [(ngModel)]="searchSongs"
+             name="search"
+             placeholder="Enter keywords"
+             
+             (focus)="searchActive = true; loading = true"
+             (blur)="searchActive = false; loading = false"
+             (ngModelChange)="onSearch(); setLoading()">
+      
+      <mat-progress-spinner *ngIf="loading" matSuffix diameter="20" mode="indeterminate" color="primary" style="margin-right: 8px;"></mat-progress-spinner>
+      
+    </mat-form-field>
+  </form>
+  <span class="spacer" style="flex: 1;"></span>
+  <div style="display: flex; align-items: center; gap: 8px; margin-left: auto;">
+    <button *ngIf="!isLoggedIn" (click)="login()">Login</button>
+    <button *ngIf="isLoggedIn" (click)="logout()">Logout</button>
+    <span *ngIf="isLoggedIn">Welcome, {{ username }}</span>
+  </div>
+</mat-toolbar>
+
+<main class="main" style="background: url('') center center / cover no-repeat fixed; min-height: 100vh; display: flex;">
+  <app-sidebar></app-sidebar>
+  <div class="main-content" style="background-color: mediumspringgreen; flex:1; display:flex; flex-direction:column; position:relative; z-index:1;  min-height:100vh;">
+    <router-outlet></router-outlet>
+  </div>
+  <!-- <app-player></app-player> -->
+</main>
+
+<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
+<!-- * * * * * * * * * * * The content above * * * * * * * * * * * * -->
+<!-- * * * * * * * * * * is only a placeholder * * * * * * * * * * * -->
+<!-- * * * * * * * * * * and can be replaced.  * * * * * * * * * * * -->
+<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
+<!-- * * * * * * * * * * End of Placeholder  * * * * * * * * * * * * -->
+<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
+<style>
+.search-input-field.search-active .mat-mdc-form-field-flex {
+  background: #e3f2fd !important;
+  transition: background 0.2s;
+}
+</style>
+
+
+

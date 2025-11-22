@@ -1,0 +1,13 @@
+<div class="yt-audio-player">
+  <iframe
+    width="320"
+    height="60"
+    [src]="embedUrl | safeUrl"
+    frameborder="0"
+    allow="autoplay; encrypted-media"
+    allowfullscreen
+    title="YouTube audio player"
+    style="border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
+  </iframe>
+  <div class="yt-audio-caption">YouTube Audio Player</div>
+</div>

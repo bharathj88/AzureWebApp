@@ -1,0 +1,57 @@
+.popular-artists {
+  background: #181818;
+  border-radius: 12px;
+  padding: 24px 20px;
+  margin: 32px 0 0 0;
+  color: black;
+}
+.header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+.header-row h2 {
+  font-size: 1.3rem;
+  margin: 0;
+}
+.show-all {
+  color: #b3b3b3;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.show-all:hover {
+  color: #1db954;
+}
+.artists-list {
+  display: flex;
+  gap: 18px;
+  overflow-x: auto;
+}
+.artist-card {
+  background: #242424;
+  border-radius: 50%;
+  padding: 14px 12px 8px 12px;
+  min-width: 120px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: background 0.2s;
+  cursor: pointer;
+}
+.artist-card:hover {
+  background: #333;
+}
+.artist-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+.artist-name {
+  font-weight: 600;
+  font-size: 1rem;
+  text-align: center;
+}

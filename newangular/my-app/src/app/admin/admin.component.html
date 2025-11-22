@@ -1,0 +1,23 @@
+
+<form [formGroup]="uploadForm" (ngSubmit)="onUpload()" class="admin-upload-container">
+  <h2>Bulk Upload Songs</h2>
+
+  <label for="file-upload">Choose file </label>
+    <input title="choose file" id="file-upload" type="file" (change)="onFileSelected($event)" accept=".csv, .json, .xlsx" />
+
+  <button mat-raised-button color="primary" type="submit" [disabled]="!uploadForm.valid || !selectedFile">Upload</button>
+  <div class="upload-status" *ngIf="uploadStatus">{{ uploadStatus }}</div>
+  <div class="upload-hint">Accepted formats: CSV, JSON, Excel</div>
+  <div *ngIf="uploadForm.controls['file'].touched && validateform('file')" class="error-msg">
+    <div>{{ validationmessage('file') }}</div>
+  </div>
+  <div>
+    <label for="category">Category:</label>
+    <select id="category" formControlName="category">
+      <option *ngFor="let cat of category" [value]="cat">{{ cat }}</option>
+    </select>
+    <div *ngIf="uploadForm.controls['category'].touched && validateform('category')" class="error-msg">
+      <div>{{ validationmessage('category') }}</div>
+    </div>
+  </div>
+</form>

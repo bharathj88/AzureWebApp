@@ -1,0 +1,13 @@
+<div class="trending-songs">
+  <div class="header-row">
+    <h2>Trending songs</h2>
+    <a class="show-all" href="#">Show all</a>
+  </div>
+  <div class="songs-list">
+    <div class="song-card" *ngFor="let song of trendingSongs">
+      <img [src]="song.image" alt="{{song.title}} cover" class="song-img" />
+      <div class="song-title">{{song.title}}</div>
+      <div class="song-artist">{{song.artist}}</div>
+    </div>
+  </div>
+</div>

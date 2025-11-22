@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@angular/localize": "^19.2.11"
+  }
+}

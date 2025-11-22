@@ -1,0 +1,22 @@
+.main-content {
+  min-height: 100vh;
+  background: no-repeat center center fixed;
+  background-size: cover;
+  
+  flex-direction: column;
+  padding: 32px;
+  box-sizing: border-box;
+  /* Optional: add overlay for readability */
+  
+}
+.main-content::before {
+  content: '';
+  position: absolute;
+  /* inset: 0; */
+  
+  /* z-index: 0; */
+}
+.main-content > * {
+  position: relative;
+  z-index: 1;
+}
