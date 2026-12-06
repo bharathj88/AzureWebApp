@@ -1,0 +1,15 @@
+<div class="ai-chat">
+  <div class="messages">
+    <div *ngFor="let m of messages" [class.user]="m.from === 'user'" [class.agent]="m.from === 'agent'">
+      <strong *ngIf="m.from === 'agent'">Agent:</strong>
+      <strong *ngIf="m.from === 'user'">You:</strong>
+      <span>{{ m.text }}</span>
+    </div>
+  </div>
+
+  <div class="input-row">
+    <input matInput placeholder="Ask the agent..." [(ngModel)]="input" (keyup.enter)="send()" />
+    <button mat-raised-button color="primary" (click)="send()" [disabled]="loading">Send</button>
+  </div>
+  <div *ngIf="loading" class="loading">Thinking...</div>
+</div>

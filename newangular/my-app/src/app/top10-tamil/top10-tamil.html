@@ -1,23 +1,73 @@
-<h2 class="route-title">{{ routeTitle }}</h2>
+<div class="page-header">
+  <h2>{{ routeTitle }}</h2>
+  <p *ngIf="searchTerm">🔍 YouTube search: "{{ searchTerm }}"</p>
+</div>
 
 <div *ngIf="loading" class="full-center">
-  <mat-spinner></mat-spinner>
-  
+  <mat-spinner diameter="50"></mat-spinner>
+  <p style="color: var(--text-secondary); margin-top: 16px; font-size: 14px;">Loading content...</p>
 </div>
-<div *ngIf="error" class="error-message">{{ error }}</div>
 
-<ng-container *ngIf="!loading && !error">
-  <div class="cards-grid">
+<div *ngIf="error && !loading" class="error-message">
+  ⚠️ {{ error }}
+</div>
+
+<ng-container *ngIf="!loading">
+  <div *ngIf="videoResults.length" class="youtube-results">
+    <h3>YouTube Results</h3>
+    <div class="cards-grid">
+      <mat-card class="song-card" *ngFor="let video of videoResults" appearance="outlined">
+        <div class="cover">
+          <img [src]="video.thumbnail?.url" [alt]="video.title" loading="lazy" />
+          <button class="play-btn" type="button" aria-label="Play video" (click)="selectVideo(video)">
+            ▶
+          </button>
+        </div>
+        <div class="title" title="{{ video.title }}">{{ video.title }}</div>
+        <div class="subtitle" title="{{ video.channelTitle }}">{{ video.channelTitle }}</div>
+      </mat-card>
+    </div>
+  </div>
+
+  <div *ngIf="!videoResults.length && searchTerm" class="empty-state">
+    <div class="empty-icon">🎵</div>
+    <h3>No YouTube results found</h3>
+    <p>Try a different search term or play local songs below</p>
+  </div>
+
+  <app-player *ngIf="selectedVideoId" [videoId]="selectedVideoId"></app-player>
+
+  <div class="audio-player-bar">
+    <div class="now-playing" *ngIf="currentSong">
+      ♫ Now playing: <strong>{{ currentSong.title }}</strong> — {{ currentSong.artist }}
+    </div>
+    <div class="now-playing" *ngIf="!currentSong">
+      Select a song to play
+    </div>
+    <audio #audioPlayer controls preload="none" crossorigin="anonymous">
+      <source [src]="currentSong?.url" type="audio/mpeg" />
+      Your browser does not support the audio element.
+    </audio>
+  </div>
+
+  <div *ngIf="songs.length" class="cards-grid">
     <mat-card class="song-card" *ngFor="let song of songs" appearance="outlined">
       <div class="cover">
-        <img [src]="song.imageurl" [alt]="song.title" />
-        <button class="play-btn" type="button" aria-label="Play">
-          <a [href]="song.url" target="_blank">Play</a>
+        <img [src]="song.imageurl" [alt]="song.title" loading="lazy" 
+             (error)="$any($event.target).src='https://via.placeholder.com/200?text=No+Image'" />
+        <button class="play-btn" type="button" aria-label="Play" (click)="playSong(song)">
+          ▶
         </button>
       </div>
       <div class="title" title="{{ song.title }}">{{ song.title }}</div>
       <div class="subtitle" title="{{ song.artist }}">{{ song.artist }}</div>
     </mat-card>
+  </div>
+
+  <div *ngIf="!songs.length && !loading" class="empty-state">
+    <div class="empty-icon">🎸</div>
+    <h3>No songs found</h3>
+    <p>No songs available for this category. Try selecting a different category.</p>
   </div>
 </ng-container>
 

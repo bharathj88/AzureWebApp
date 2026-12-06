@@ -1,0 +1,8 @@
+.ai-chat { position: fixed; right: 16px; bottom: 16px; width: 320px; background: white; border: 1px solid #ddd; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); padding: 12px; z-index: 2000; }
+.ai-chat .messages { max-height: 240px; overflow: auto; margin-bottom: 8px; }
+.ai-chat .messages div { padding: 6px; margin-bottom: 6px; border-radius: 4px; }
+.ai-chat .messages div.user { background: #e3f2fd; text-align: right; }
+.ai-chat .messages div.agent { background: #f1f1f1; text-align: left; }
+.ai-chat .input-row { display:flex; gap:8px; }
+.ai-chat input { flex:1; padding:8px; border:1px solid #ccc; border-radius:4px; }
+.ai-chat .loading { font-size: 12px; color: #666; margin-top:6px; }

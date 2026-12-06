@@ -9,10 +9,11 @@ import { RoleGuard } from './CustomGuard';
 import { AppComponent } from './app.component';
 
 export const routes: Routes = [
-  { path: '**', component: Top10TamilComponent, canActivate: [MsalGuard]},//, RoleGuard] },
-  { path: 'albums', component: AlbumsComponent}, //, canActivate: [MsalGuard, RoleGuard] },
-  { path: 'artists', component: ArtistsComponent}, //, canActivate: [MsalGuard, RoleGuard] },
+  { path: '', redirectTo: 'top10-tamil', pathMatch: 'full' },
+  { path: 'top10-tamil', component: Top10TamilComponent },
+  { path: 'albums', component: Top10TamilComponent },
+  { path: 'artists', component: Top10TamilComponent },
   { path: 'cookies', component: CookiesComponent},//, canActivate: [MsalGuard, RoleGuard] },
-  // canActivate: [MsalGuard, RoleGuard] },
-  { path: 'admin', component: AdminComponent }
+  { path: 'admin', component: AdminComponent },
+  { path: '**', redirectTo: 'top10-tamil' }
 ];

@@ -1,0 +1,184 @@
+{
+  "songs": [
+    {
+      "Id": 1,
+      "Title": "Jinguchaa",
+      "Artist": "Vaishali Samant, Shakthisree Gopalan & Adithya RK",
+      "Album": "Thug Life",
+      "Year": 2025,
+      "albumArtUrl": "No direct URL found (film likely in production)",
+      "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+    },
+    {
+      "Id": 2,
+      "Title": "Sugar Baby",
+      "Artist": "Alexandra Joy, Shubha, Sarath Santosh",
+      "Album": "Thug Life",
+      "Year": 2025,
+      "albumArtUrl": "No direct URL found (film likely in production)",
+      "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3"
+    },
+    {
+      "Id": 3,
+      "Title": "Muththa Mazhai",
+      "Artist": "Chinmayi Sripada, Siva Ananth",
+      "Album": "Thug Life",
+      "Year": 2025,
+      "albumArtUrl": "No direct URL found (film likely in production)",
+      "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3"
+    },
+    {
+      "Id": 4,
+      "Title": "Vinveli Nayaga",
+      "Artist": "A. R. Rahman",
+      "Album": "Thug Life",
+      "Year": 2025,
+      "albumArtUrl": "No direct URL found (film likely in production)",
+      "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3"
+    },
+    {
+      "Id": 5,
+      "Title": "Anju Vanna Poove",
+      "Artist": "Charulatha Mani, Karthik Netha",
+      "Album": "Thug Life",
+      "Year": 2025,
+      "albumArtUrl": "No direct URL found (film likely in production)",
+      "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3"
+    },
+    {
+      "Id": 6,
+      "Title": "O Maara",
+      "Artist": "Paal Dabba",
+      "Album": "Thug Life",
+      "Year": 2025,
+      "albumArtUrl": "No direct URL found (film likely in production)",
+      "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-6.mp3"
+    },
+    {
+      "Id": 7,
+      "Title": "Asakaayan",
+      "Artist": "Airaa Udupi",
+      "Album": "Weapon",
+      "Year": 2025,
+      "albumArtUrl": "No direct URL found (film likely in production)",
+      "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-7.mp3"
+    },
+    {
+      "Id": 8,
+      "Title": "Spark",
+      "Artist": "Yuvan Shankar Raja, Vrusha Balu",
+      "Album": "The Greatest Of All Time",
+      "Year": 2025,
+      "albumArtUrl": "No direct URL found (film likely in production)",
+      "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3"
+    },
+    {
+      "Id": 9,
+      "Title": "Dhama Dhama",
+      "Artist": "Yazin Nazir, Guru Hariraj",
+      "Album": "Miss You",
+      "Year": 2025,
+      "albumArtUrl": "No direct URL found (film likely in production)",
+      "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-9.mp3"
+    },
+    {
+      "Id": 10,
+      "Title": "Lavender Neramae",
+      "Artist": "Adithya Rk, Alexandra Rahman",
+      "Album": "Kadhalikka Neramillai",
+      "Year": 2025,
+      "albumArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a4/ce/74/a4ce74c1-697e-128a-7988-348e3a2c58cd/886450_cover.jpg/600x600bb.jpg",
+      "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-10.mp3"
+    },
+    {
+      "Id": 11,
+      "Title": "Tholanja Manasu",
+      "Artist": "Yuvan Shankar Raja",
+      "Album": "Nesippaya",
+      "Year": 2025,
+      "albumArtUrl": "No direct URL found (film likely in production)",
+      "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-11.mp3"
+    },
+    {
+      "Id": 12,
+      "Title": "Por Theme",
+      "Artist": "Gaurav Godkhindi",
+      "Album": "Por",
+      "Year": 2025,
+      "albumArtUrl": "No direct URL found (film likely in production)",
+      "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-12.mp3"
+    },
+    {
+      "Id": 13,
+      "Title": "Jimikki Ponnu",
+      "Artist": "Anirudh Ravichander, Jonita Gandhi",
+      "Album": "Varisu",
+      "Year": 2025,
+      "albumArtUrl": "https://upload.wikimedia.org/wikipedia/en/2/25/Varisu_soundtrack_cover.jpg",
+      "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-13.mp3"
+    },
+    {
+      "Id": 14,
+      "Title": "Og Sambavam",
+      "Artist": "G.V. Prakash Bhagyaraj, Harine",
+      "Album": "Good Bad Ugly",
+      "Year": 2025,
+      "albumArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a4/ce/74/a4ce74c1-697e-128a-7988-348e3a2c58cd/886450_cover.jpg/600x600bb.jpg",
+      "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-14.mp3"
+    },
+    {
+      "Id": 15,
+      "Title": "Kadhal Psycho",
+      "Artist": "Anirudh Ravichander",
+      "Album": "Psycho",
+      "Year": 2020,
+      "albumArtUrl": "https://upload.wikimedia.org/wikipedia/en/0/05/Psycho_%28soundtrack%29_cover.jpg",
+      "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-15.mp3"
+    },
+    {
+      "Id": 16,
+      "Title": "Ponnana Kannu",
+      "Artist": "G.V. Prakash Kumar",
+      "Album": "Ranam Aram Thavarel",
+      "Year": 2025,
+      "albumArtUrl": "No direct URL found (film likely in production)",
+      "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-16.mp3"
+    },
+    {
+      "Id": 17,
+      "Title": "Fear Song",
+      "Artist": "Anirudh Ravichander",
+      "Album": "Leo",
+      "Year": 2024,
+      "albumArtUrl": "https://upload.wikimedia.org/wikipedia/en/4/4b/Leo_%28soundtrack%29_cover.jpg",
+      "url": "https://file-examples.com/wp-content/uploads/2017/11/file_example_MP3_700KB.mp3"
+    },
+    {
+      "Id": 18,
+      "Title": "Un Nenapey",
+      "Artist": "G.V. Prakash Kumar",
+      "Album": "Maaran",
+      "Year": 2024,
+      "albumArtUrl": "https://upload.wikimedia.org/wikipedia/en/1/14/Maaran_soundtrack_cover.jpg",
+      "url": "https://file-examples.com/wp-content/uploads/2017/11/file_example_MP3_1MG.mp3"
+    },
+    {
+      "Id": 19,
+      "Title": "God Bless U",
+      "Artist": "Anirudh Ravichander, Paal Dabba, G.V. Prakash Kumar",
+      "Album": "Good Bad Ugly",
+      "Year": 2025,
+      "albumArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a4/ce/74/a4ce74c1-697e-128a-7988-348e3a2c58cd/886450_cover.jpg/600x600bb.jpg",
+      "url": "https://file-examples.com/wp-content/uploads/2017/11/file_example_MP3_2MG.mp3"
+    },
+    {
+      "Id": 20,
+      "Title": "Hayyoda",
+      "Artist": "Anirudh Ravichander, Priya Mali",
+      "Album": "Jawan (Tamil)",
+      "Year": 2024,
+      "albumArtUrl": "https://upload.wikimedia.org/wikipedia/en/7/7b/Jawan_%28soundtrack%29_cover.jpg",
+      "url": "https://file-examples.com/wp-content/uploads/2017/11/file_example_MP3_5MG.mp3"
+    }
+  ]
+}

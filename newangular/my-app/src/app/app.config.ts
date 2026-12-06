@@ -1,4 +1,4 @@
-import { ApplicationConfig } from '@angular/core';
+import { ApplicationConfig, importProvidersFrom } from '@angular/core';
 import { provideRouter } from '@angular/router';
 import { MsalService, MSAL_INSTANCE, MsalGuard, MsalBroadcastService } from '@azure/msal-angular';
 import { msalConfig } from './auth-config';
@@ -38,18 +38,22 @@ export function MSALGuardConfigFactory(): MsalGuardConfiguration {
 // The MSAL Service, MSAL Guard, and MSAL Broadcast Service are provided for use in the application
 // The HttpClientModule is imported to enable HTTP requests in the application
 export const appConfig: ApplicationConfig = {
-  providers: [provideRouter(routes), provideAnimationsAsync(),
-    
-      {
-        provide: MSAL_INSTANCE,
-        useFactory: MSALInstanceFactory
-      },
-      {
-        provide: MSAL_GUARD_CONFIG,
-        useFactory: MSALGuardConfigFactory
-      },
-      MsalService,HttpClientModule,MsalGuard,MsalBroadcastService 
-    ] 
+  providers: [
+    provideRouter(routes),
+    provideAnimationsAsync(),
+    importProvidersFrom(HttpClientModule),
+    {
+      provide: MSAL_INSTANCE,
+      useFactory: MSALInstanceFactory
+    },
+    {
+      provide: MSAL_GUARD_CONFIG,
+      useFactory: MSALGuardConfigFactory
+    },
+    MsalService,
+    MsalGuard,
+    MsalBroadcastService
+  ]
 };
 // This configuration sets up the Angular application to use MSAL for authentication with Azure AD
 // It includes the necessary providers for routing, animations, and MSAL services.
